@@ -24,6 +24,10 @@ class Tests(unittest.TestCase):
         self.assertEqual(int(mttr(inc).total_seconds() // 60), 43)
         self.assertEqual(noisiest(inc, 1), [("checkout-api", 2)])
 
+    def test_cells_are_escaped(self):
+        from oncall_digest.render import _cell
+        self.assertEqual(_cell("a | b\nc *d*"), "a \\| b c \\*d\\*")
+
     def test_cli(self):
         self.assertEqual(main([str(EXAMPLE), "--until", "2026-11-27"]), 0)
 
