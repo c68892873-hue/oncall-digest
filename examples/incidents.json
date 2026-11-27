@@ -1,0 +1,18 @@
+{
+  "incidents": [
+    {"id": "INC-2041", "title": "checkout p99 latency over 2s", "service": "checkout-api", "severity": "SEV2",
+     "opened_at": "2026-11-20T03:12:00Z", "acknowledged_at": "2026-11-20T03:19:00Z", "resolved_at": "2026-11-20T04:02:00Z",
+     "responder": "priya", "tags": ["latency", "db"]},
+    {"id": "INC-2042", "title": "disk 90% on search-indexer-2", "service": "search-indexer", "severity": "SEV3",
+     "opened_at": "2026-11-21T14:40:00Z", "acknowledged_at": "2026-11-21T14:44:00Z", "resolved_at": "2026-11-21T15:10:00Z",
+     "responder": "tom"},
+    {"id": "INC-2043", "title": "payment webhook retries piling up", "service": "payments-worker", "severity": "SEV1",
+     "opened_at": "2026-11-23T22:05:00Z", "acknowledged_at": "2026-11-23T22:07:00Z", "resolved_at": "2026-11-24T00:31:00Z",
+     "responder": "priya", "tags": ["queue"]},
+    {"id": "INC-2044", "title": "cert expiry warning for internal grafana", "service": "observability", "severity": "SEV4",
+     "opened_at": "2026-11-25T09:00:00Z", "responder": "marek"},
+    {"id": "INC-2045", "title": "5xx spike after deploy 7f3c2a1", "service": "checkout-api", "severity": "SEV2",
+     "opened_at": "2026-11-26T16:21:00Z", "acknowledged_at": "2026-11-26T16:30:00Z", "resolved_at": "2026-11-26T16:58:00Z",
+     "responder": "tom", "tags": ["deploy", "rollback"]}
+  ]
+}
