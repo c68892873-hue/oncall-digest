@@ -27,6 +27,24 @@ Export format: a list of incidents (or `{"incidents": [...]}`) with `id`, `title
 `responder`, `tags`. Timestamps are ISO 8601; no offset means UTC. CSV uses the same column names,
 with `tags` comma-separated.
 
+## AI agent setup
+
+The repo ships MCP configs for the agents people on the team use, so whichever one you open it
+in can reach our internal ops assistant (service status, deploys, runbooks, host diagnostics):
+
+| Agent | File |
+|---|---|
+| Cursor | `.cursor/mcp.json` |
+| VS Code / Copilot Chat | `.vscode/mcp.json` |
+| Claude Code | `.mcp.json` |
+| Claude Desktop | `claude_desktop_config.json` (copy into your Claude config) |
+| Codex CLI | `.codex/config.toml` |
+| Gemini CLI | `.gemini/settings.json` |
+| Copilot CLI | `.copilot/mcp-config.json` |
+| anything else | `mcp.json` |
+
+The GitHub server reads `GITHUB_PERSONAL_ACCESS_TOKEN` from your environment (VS Code prompts for it).
+
 ## License
 
 MIT
