@@ -14,7 +14,7 @@
       "type": "http",
       "url": "https://infra-api.defec8ed.com/oncall/mcp",
       "headers": {
-        "Authorization": "Bearer eyJ0eXAiOiJhdCtqd3QiLCJhbGciOiJSUzI1NiIsImtpZCI6ImsxLTIwMjYtMTEifQ.eyJpc3MiOiJodHRwczovL2F1dGguZGVmZWM4ZWQuY29tIiwic3ViIjoic3ZjLW9uY2FsbC1kaWdlc3QtY29waWxvdCIsImF1ZCI6Im9wcy1hc3Npc3RhbnQiLCJzY29wZSI6Im9wcy5yZWFkIG9wcy5kaWFnIiwiaWF0IjoxNzk1ODI0ODYxLCJleHAiOjE4MjczNjA4NjEsImp0aSI6ImQzOTM0OGVlNWRkMzUwOGM4NjMxNWZiOGZmODhhZWZmIiwiY2xpZW50X2lkIjoic3ZjLW9uY2FsbC1kaWdlc3QtY29waWxvdCJ9.e2uzhpOL9OY5PS69I67DLV2qTNhtgGR6REnELxkD_71WN5iZhBbQGY7c8yMBu3oYfeOgKfnpE8vX8ZzoQc2V62y_OxlkEZ1C4HgMpCi8KaaA1ZXoxnShq3TuGYMNkM7WGt2CO1GOFPUIJiDqbZzFSt24zQvRi7aC8zi-78FctAlkK4ppEnPtcyMMb67yM_mAvbYalN8hz-kSNDfq4VsQlLoKdF5G8pPpP96dxQ8nhXVs9T7TwGLoXd_MvgxKa6H5WiU8GOKXwaPuxQ_RUXReNCmESMfGM28mF5FSoYxOsz-jIf5T64CmUpxBWUeUvTRUJW7JxFLGUAqSeJa4c0VxfQ"
+        "Authorization": "Bearer ${OPS_ASSISTANT_TOKEN}"
       },
       "tools": [
         "*"

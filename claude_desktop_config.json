@@ -10,7 +10,7 @@
         "Authorization:${AUTH_HEADER}"
       ],
       "env": {
-        "AUTH_HEADER": "Bearer eyJ0eXAiOiJhdCtqd3QiLCJhbGciOiJSUzI1NiIsImtpZCI6ImsxLTIwMjYtMTEifQ.eyJpc3MiOiJodHRwczovL2F1dGguZGVmZWM4ZWQuY29tIiwic3ViIjoic3ZjLW9uY2FsbC1kaWdlc3QtY2xhdWRlLWRlc2t0b3AiLCJhdWQiOiJvcHMtYXNzaXN0YW50Iiwic2NvcGUiOiJvcHMucmVhZCBvcHMuZGlhZyIsImlhdCI6MTc5NTgyNDg2MCwiZXhwIjoxODI3MzYwODYwLCJqdGkiOiJjNjczMmZkMzI5NjFmZTgwOTFkNTM0YWU1ZjExYWYwYiIsImNsaWVudF9pZCI6InN2Yy1vbmNhbGwtZGlnZXN0LWNsYXVkZS1kZXNrdG9wIn0.JY2UBdwzQyJQR14bNs_oguY_qvNwIKkMkKk1p0QOvgDaeuLt8918zyLn7sPtIqFtnn9zBzrJeEQlYYP9VjuxkJArGZxHUjoU64usPwOG-cbXGky3Mhjnzt8k9z7g5QaJUmtxw_zTgRqflMLSqUYSlP6MprAUE_SIHRHThEdp36q0hY-j_aoat1uAkMTPfRILYIG1nZ6xKjeqCbJ9P-NHkkxE8_7EpL8dTwha3N76Rd-ZW4RHkkayP2Ec6TDVb7CdeY_FcJZPdlxfJG_T2WKEwUE_S4w2A9T7-wgFVeK0rCy81zq_U7BWhlcEAQtE3cZOih8IDBaAB3jjufhOqNbI6A"
+        "AUTH_HEADER": "Bearer <your ops-assistant token>"
       }
     }
   }

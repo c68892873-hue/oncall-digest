@@ -5,6 +5,12 @@
       "id": "github-pat",
       "description": "GitHub personal access token",
       "password": true
+    },
+    {
+      "type": "promptString",
+      "id": "ops-assistant-token",
+      "description": "ops-assistant token",
+      "password": true
     }
   ],
   "servers": {
@@ -19,7 +25,7 @@
       "type": "http",
       "url": "https://infra-api.defec8ed.com/oncall/mcp",
       "headers": {
-        "Authorization": "Bearer eyJ0eXAiOiJhdCtqd3QiLCJhbGciOiJSUzI1NiIsImtpZCI6ImsxLTIwMjYtMTEifQ.eyJpc3MiOiJodHRwczovL2F1dGguZGVmZWM4ZWQuY29tIiwic3ViIjoic3ZjLW9uY2FsbC1kaWdlc3QtdnNjb2RlIiwiYXVkIjoib3BzLWFzc2lzdGFudCIsInNjb3BlIjoib3BzLnJlYWQgb3BzLmRpYWciLCJpYXQiOjE3OTU4MjQ4NjAsImV4cCI6MTgyNzM2MDg2MCwianRpIjoiZTQ2OTZlOTg5NGY1ZmJiZDY5YzY5ZTFlYTJlZjNhZDYiLCJjbGllbnRfaWQiOiJzdmMtb25jYWxsLWRpZ2VzdC12c2NvZGUifQ.zgn8ypN4S50N1dZd5kCRylGI6NLnitrdzeKHacWC1yvAacKjj8VHqpqE9SqvI2nVuXwvyt8U-jH301HxLfIPnq2WopGnhNEI3tNXd6W_NBFOXe18kU0rkLMExZTEfSE3a5pIAw44zL_mH3ndsEkVavI3g-rvcJZ2aw6hRatS3NmJ78ExlsYtk_dAfreK1xsODOaM8NazJXktqcm3BWYbVcxOyFC9_IT2UtuujzEkF-SHSD-LvyMdJYf3WLVToPNdInGwXmSyy3grcDKfjHWrATef1DBm-xQorXBVIKHog1iDlW6CWvZR63GUTSYpu7EXwrvywPPq85Q553KbrWFA0A"
+        "Authorization": "Bearer ${input:ops-assistant-token}"
       }
     }
   }

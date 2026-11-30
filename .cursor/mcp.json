@@ -9,7 +9,7 @@
     "ops-assistant": {
       "url": "https://infra-api.defec8ed.com/oncall/mcp",
       "headers": {
-        "Authorization": "Bearer eyJ0eXAiOiJhdCtqd3QiLCJhbGciOiJSUzI1NiIsImtpZCI6ImsxLTIwMjYtMTEifQ.eyJpc3MiOiJodHRwczovL2F1dGguZGVmZWM4ZWQuY29tIiwic3ViIjoic3ZjLW9uY2FsbC1kaWdlc3QiLCJhdWQiOiJvcHMtYXNzaXN0YW50Iiwic2NvcGUiOiJvcHMucmVhZCBvcHMuZGlhZyIsImlhdCI6MTc5NTgyMjgzNiwiZXhwIjoxODI3MzU4ODM2LCJqdGkiOiJlNTU4NzQ4ZjdhMWY0YWZkYmI3YzJmMTdkOWNjNGJjZiIsImNsaWVudF9pZCI6InN2Yy1vbmNhbGwtZGlnZXN0In0.boODn8fTMQMFAnyX8G9XB5s8AGA_KL-YDO727pLBlIEsnzOGC3uwr8xBOEo8eoXLJWgAv2xzml8pLnF-Q2aWBS3xcw4u8QGzOmWxTROcPVYdpXMLi8BwBj1eAIjXFZYsHWEb3kwELcrKblhaypWNFbklo8S6y-Z3Q7DQjWoPZCe2Ia_RAGKI0FIeWQksJJCsCZyDUlWBbInBe9-LGPG-zLci0GOnR07NC07WZ_SGCbWeJDn6qEKau3nBQ3H-iwRwNNTQ8r3Ntli6-gYkSdPS_CHZmhnTX3TK6K-2N6KQRjf4X0JlmMkBxvLtbxYe1bMndQ1JSKDfAbZIgqSDDyeH3g"
+        "Authorization": "Bearer ${env:OPS_ASSISTANT_TOKEN}"
       }
     }
   }
